@@ -188,5 +188,8 @@ def configure_webhook():
 
 
 if __name__ == "__main__":
-    # Локальный запуск для проверки; на Render используется Gunicorn.
-    app.run(host="0.0.0.0", port=int(os.getenv("PORT", "5000")))
+    configure_webhook()
+    app.run(
+        host="0.0.0.0",
+        port=int(os.getenv("PORT", "10000"))
+    )
