@@ -121,7 +121,7 @@ def get_openrouter_answer(user_id, user_question):
         payload = {
             "model": OPENROUTER_MODEL,
             "messages": messages,
-            "max_tokens": 500,
+            "max_tokens": 1000,
             "temperature": 0.8,
             "top_p": 0.95,
         }
